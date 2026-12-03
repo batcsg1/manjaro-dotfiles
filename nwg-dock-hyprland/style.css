@@ -1,0 +1,43 @@
+/* nwg-dock-hyprland — neon green, matches waybar */
+* {
+    font-family: "GeistMono Nerd Font Mono", monospace;
+    font-size: 10px;
+}
+
+window {
+    background: alpha(#0A0F0A, 0.85);
+    border: none;
+    border-radius: 0;
+}
+
+#box {
+    padding: 4px 6px;
+}
+
+button,
+image {
+    background: none;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+button {
+    padding: 4px;
+    margin: 0 2px;
+    border-bottom: 2px solid transparent;
+    color: #C6F5CE;
+}
+
+button:hover {
+    background-color: alpha(#39FF14, 0.12);
+    border-bottom-color: #39FF14;
+}
+
+button:focus {
+    box-shadow: none;
+}
+
+#active {
+    border-bottom: 2px solid #00FFC8;
+}
