@@ -54,7 +54,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("sleep 1 && hyprpaper")
 	hl.exec_cmd("sleep 2 && hyprflow restore")
 	hl.exec_cmd("openrgb -p rog")
-	hl.exec_cmd("nwg-dock-hyprland -d -p bottom -i 32 -mb 6 -s style.css")
+	hl.exec_cmd("nwg-dock-hyprland -r -p bottom -i 26 -mb 6 -s style.css -lp start -c 'wofi --show drun' -ico $HOME/.config/nwg-dock-hyprland/manjaro.svg")
 	--   hl.exec_cmd("waybar -c ~/.config/waybar/config -s ~/.config/waybar/style.css &")
 end)
 
