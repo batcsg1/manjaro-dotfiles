@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Yazi
+Icon=yazi
+Comment=Blazing fast terminal file manager written in Rust, based on async I/O
+# wofi passes terminal apps' Exec line to kitty as one argument ("yazi %f"),
+# which kitty can't run. Launch kitty directly instead.
+Exec=kitty --class yazi -e yazi %f
+Terminal=false
+Type=Application
+MimeType=inode/directory
+Categories=Utility;Core;System;FileTools;FileManager;ConsoleOnly
+Keywords=File;Manager;Explorer;Browser;Launcher
