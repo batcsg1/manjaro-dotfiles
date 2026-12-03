@@ -1,7 +1,7 @@
 {
     "layer": "top",
     "position": "top",
-    "height": 30,
+    "height": 22,
     "spacing": 4,
     "fixed-center": true,
     "modules-left": ["custom/distro", "hyprland/workspaces", "temperature", "cpu", "memory", "disk", "pulseaudio"],

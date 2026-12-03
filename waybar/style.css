@@ -49,9 +49,6 @@
 window#waybar {
     background: alpha(@neon0, 0.85);
     color: @neon4;
-    border-bottom: 2px solid transparent;
-    border-image: linear-gradient(90deg,
-        #00FFC8, #39FF14, #76FF3C, #0ABF53, #00E5A0, #76FF3C, #39FF14) 1;
 }
 
 tooltip {
@@ -65,9 +62,9 @@ tooltip label { color: @neon4; }
 #custom-distro {
     border-bottom: 2px solid @neon8;
     color: #ffffff;
-    border-radius: 8px;
-    padding: 2px 8px;
-    margin: 4px 2px;
+    border-radius: 0;
+    padding: 0 8px;
+    margin: 2px 2px;
     font-size: 12px;
     font-weight: bold;
     background-color: #1a3a3a;
@@ -85,16 +82,16 @@ tooltip label { color: @neon4; }
 #cpu,
 #battery {
     background-color: alpha(@neon1, 0.85);
-    border-radius: 8px;
-    padding: 2px 14px;
-    margin: 4px 2px;
+    border-radius: 0;
+    padding: 0 14px;
+    margin: 2px 2px;
     font-weight: bold;
     border-bottom: 2px solid transparent;
 }
 
 /* clock: neon gradient wash, text + underline drift through the greens */
 #clock {
-    margin: 4px 6px;
+    margin: 2px 6px;
     background: linear-gradient(90deg,
         alpha(#00FFC8, 0.15),
         alpha(#39FF14, 0.15),
@@ -116,7 +113,7 @@ tooltip label { color: @neon4; }
 #custom-netspeed { color: @neon9;  border-bottom-color: @neon9;  background-color: alpha(mix(@neon0, @neon9,  0.15), 0.90); }
 #network         { color: @neon10; border-bottom-color: @neon10; background-color: alpha(mix(@neon0, @neon10, 0.15), 0.90); }
 #bluetooth       { color: @neon15; border-bottom-color: @neon15; background-color: alpha(mix(@neon0, @neon15, 0.15), 0.90); }
-#battery         { color: @neon14; border-bottom-color: @neon14; background-color: alpha(mix(@neon0, @neon14, 0.15), 0.90); padding: 2px 10px; }
+#battery         { color: @neon14; border-bottom-color: @neon14; background-color: alpha(mix(@neon0, @neon14, 0.15), 0.90); padding: 0 10px; }
 #tray            { padding: 0 10px; color: @neon4; }
 
 /* states */
@@ -165,10 +162,10 @@ tooltip label { color: @neon4; }
     color: rgba(230, 230, 240, 0.5);
     border: none;
     border-bottom: 2px solid transparent;
-    border-radius: 8px;
+    border-radius: 0;
     box-shadow: none;
-    padding: 2px 8px;
-    margin: 4px 2px;
+    padding: 0 8px;
+    margin: 2px 2px;
     min-width: 0;
     font-size: 10px;
     font-weight: bold;
